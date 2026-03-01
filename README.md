@@ -1,2 +1,2 @@
-# smart-crop-recommendation-system
-ML-based web app that suggests optimal crops based on soil type, location, and season.
+# Decentralized Healthcare Data Access System
+A full-stack Web3 healthcare platform enabling patient-controlled medical record access with blockchain-backed consent and audit trails.
